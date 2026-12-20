@@ -703,16 +703,8 @@ ainaVoiceSample.addEventListener('ended',()=>{
 });
 
 
-const ainaLanguageObserver = new MutationObserver(()=>{
- const btn=document.getElementById('playAinaSample');
- const title=document.getElementById('ainaVoiceTitle');
- const status=document.getElementById('ainaVoiceStatus');
- if(btn && ainaVoiceSample.paused){
-  btn.textContent=lang==='en'?'▶ Preview Aina voice':'▶ Dengar suara Aina';
-  title.textContent=lang==='en'?'THS Voice — Aina':'THS Voice — Aina';
-  status.textContent=lang==='en'?'Official THS Feel voice sample':'Sampel suara rasmi THS Feel';
- }
-});
-ainaLanguageObserver.observe(document.body,{childList:true,subtree:true,characterData:true});
+// Removed the page-wide MutationObserver: it watched its own text updates
+// and could repeatedly retrigger itself, freezing the browser tab.
+// Voice labels are initialized directly and updated when the preview is used.
 
 </script>
