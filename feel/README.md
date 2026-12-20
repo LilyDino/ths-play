@@ -1,30 +1,29 @@
-# THS Feel 3.0 — Foundation
+# THS Feel 3.0 — Foundation + First Game
 
 A clean rebuild of THS Feel under THS Play.
 
-## Current phase
-Phase 1 — Foundation shell.
-
-Implemented:
-- Responsive home screen.
-- Five world cards.
+## Implemented
+- Responsive home screen and five world cards.
 - Bahasa Melayu / English interface switching.
 - Grown-ups information panel.
-- Sound preference control placeholder (UI only; audio engine is not connected yet).
-- Reduced-motion support.
+- First interactive activity: **Meet the Feelings** (Emotion Garden).
+- Six foundational feelings: happy, sad, angry, scared, surprised and confused.
+- Selectable feeling cards with explanatory feedback.
+- Replay/reset and close controls.
+- Keyboard-accessible buttons, visible focus, responsive layout and reduced-motion support.
 - No external JavaScript libraries.
 
-Not yet implemented:
-- Official Lily image asset (current mascot area is a temporary placeholder).
-- Real audio playback and Aina narration.
-- Interactive game engine and six games.
-- Progress persistence.
+## Still in development
+- Official Lily mascot image (temporary placeholder remains).
+- Aina narration and Gentle Storybook Piano audio.
+- Remaining five core games: Emotion Detective, Feeling Memory, What Am I Feeling?, Build My Calm Place and What Happens Next?
+- Remaining world experiences and progress persistence.
+- Full accessibility, device and gameplay QA.
 
 ## Preview
-When GitHub Pages is enabled, open:
 https://lilydino.github.io/ths-play/feel/
 
 ## Development rules
-Do not replace the old root homepage yet. This new build lives in /feel/ so the existing THS Feel 2.4 demo remains available while the rebuild is tested.
+The new build lives in /feel/ so the existing root homepage and legacy demo remain untouched while the rebuild is tested. Do not describe the product as complete until all six core games, audio, accessibility and QA are finished.
 
 Play first. Learn naturally.
